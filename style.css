@@ -1,0 +1,69 @@
+
+.karobka1{
+    width: auto;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    gap: 230px;
+    background-color: white;
+
+    
+}
+
+.text1{
+    color: black;
+    background-color: white;
+    font-size: medium;
+    text-align: left;
+    
+    
+}
+.text3{
+    text-align: right;
+    background-color: white;
+    
+    
+}
+.text2{
+background-color: white;
+text-align: center;
+}
+.karobka2{
+    margin-top: 20px;
+    background-color: white;
+    text-align: center;
+}
+.karobka3{
+    background-color: white;
+    width: auto;
+    height: 400px;
+    display: flex;
+    gap: 500px;
+   padding-left: 100px;
+}
+.text6{
+    background-color: red;
+    width: 400px;
+    height: 150px;
+    font-size: xx-large;
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+}
+.text7{
+    background-color: red;
+    width: 400px;
+    height: 150px;
+    font-size: xx-large;
+    color: white;
+    text-align: center;
+    padding-top: 200px;
+}
+.karobka4{
+    background-color: aqua;
+    width: auto;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    gap: 230px;
+}
